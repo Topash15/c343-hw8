@@ -21,7 +21,7 @@ public class treeTest
         bst.printLevelOrder();
         
         bst.remove(14);
-        bst.remove(13);
+        bst.remove(13); 
         bst.remove(9);
         System.out.println("\nAVL Tree with 11 nodes:");
         bst.printLevelOrder();        
